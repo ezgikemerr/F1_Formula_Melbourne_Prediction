@@ -1,0 +1,612 @@
+season,round,race_date,driverId,driver,dob,constructorId,grid,position,status
+1996,1,1996-03-10,damon_hill,Damon Hill,1960-09-17,williams,2,1,Finished
+1996,1,1996-03-10,villeneuve,Jacques Villeneuve,1971-04-09,williams,1,2,Finished
+1996,1,1996-03-10,irvine,Eddie Irvine,1965-11-10,ferrari,3,3,Finished
+1996,1,1996-03-10,berger,Gerhard Berger,1959-08-27,benetton,7,4,Finished
+1996,1,1996-03-10,hakkinen,Mika Häkkinen,1968-09-28,mclaren,5,5,Finished
+1996,1,1996-03-10,salo,Mika Salo,1966-11-30,tyrrell,10,6,+1 Lap
+1996,1,1996-03-10,panis,Olivier Panis,1966-09-02,ligier,11,7,+1 Lap
+1996,1,1996-03-10,frentzen,Heinz-Harald Frentzen,1967-05-18,sauber,9,8,+1 Lap
+1996,1,1996-03-10,rosset,Ricardo Rosset,1968-07-27,footwork,18,9,+2 Laps
+1996,1,1996-03-10,diniz,Pedro Diniz,1970-05-22,ligier,20,10,+2 Laps
+1996,1,1996-03-10,katayama,Ukyo Katayama,1963-05-29,tyrrell,15,11,+3 Laps
+1996,1,1996-03-10,lamy,Pedro Lamy,1972-03-20,minardi,17,12,Safety belt
+1996,1,1996-03-10,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,4,13,Brakes
+1996,1,1996-03-10,fisichella,Giancarlo Fisichella,1973-01-14,minardi,16,14,Clutch
+1996,1,1996-03-10,barrichello,Rubens Barrichello,1972-05-23,jordan,8,15,Engine
+1996,1,1996-03-10,coulthard,David Coulthard,1971-03-27,mclaren,13,16,Throttle
+1996,1,1996-03-10,verstappen,Jos Verstappen,1972-03-04,footwork,12,17,Engine
+1996,1,1996-03-10,alesi,Jean Alesi,1964-06-11,benetton,6,18,Collision
+1996,1,1996-03-10,brundle,Martin Brundle,1959-06-01,jordan,19,19,Collision
+1996,1,1996-03-10,herbert,Johnny Herbert,1964-06-25,sauber,14,20,Collision
+1997,1,1997-03-09,coulthard,David Coulthard,1971-03-27,mclaren,4,1,Finished
+1997,1,1997-03-09,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,3,2,Finished
+1997,1,1997-03-09,hakkinen,Mika Häkkinen,1968-09-28,mclaren,6,3,Finished
+1997,1,1997-03-09,berger,Gerhard Berger,1959-08-27,benetton,10,4,Finished
+1997,1,1997-03-09,panis,Olivier Panis,1966-09-02,prost,9,5,Finished
+1997,1,1997-03-09,larini,Nicola Larini,1964-03-19,sauber,13,6,Finished
+1997,1,1997-03-09,nakano,Shinji Nakano,1971-04-01,prost,16,7,+2 Laps
+1997,1,1997-03-09,frentzen,Heinz-Harald Frentzen,1967-05-18,williams,2,8,Brakes
+1997,1,1997-03-09,trulli,Jarno Trulli,1974-07-13,minardi,17,9,+3 Laps
+1997,1,1997-03-09,diniz,Pedro Diniz,1970-05-22,arrows,22,10,+4 Laps
+1997,1,1997-03-09,barrichello,Rubens Barrichello,1972-05-23,stewart,11,11,Engine
+1997,1,1997-03-09,salo,Mika Salo,1966-11-30,tyrrell,18,12,Engine
+1997,1,1997-03-09,magnussen,Jan Magnussen,1973-07-04,stewart,19,13,Suspension
+1997,1,1997-03-09,alesi,Jean Alesi,1964-06-11,benetton,8,14,Fuel
+1997,1,1997-03-09,katayama,Ukyo Katayama,1963-05-29,minardi,15,15,Electrical
+1997,1,1997-03-09,fisichella,Giancarlo Fisichella,1973-01-14,jordan,14,16,Spun off
+1997,1,1997-03-09,verstappen,Jos Verstappen,1972-03-04,tyrrell,21,17,Spun off
+1997,1,1997-03-09,ralf_schumacher,Ralf Schumacher,1975-06-30,jordan,12,18,Gearbox
+1997,1,1997-03-09,villeneuve,Jacques Villeneuve,1971-04-09,williams,1,19,Collision
+1997,1,1997-03-09,irvine,Eddie Irvine,1965-11-10,ferrari,5,20,Collision
+1997,1,1997-03-09,herbert,Johnny Herbert,1964-06-25,sauber,7,21,Collision
+1997,1,1997-03-09,damon_hill,Damon Hill,1960-09-17,arrows,20,22,Throttle
+1998,1,1998-03-08,hakkinen,Mika Häkkinen,1968-09-28,mclaren,1,1,Finished
+1998,1,1998-03-08,coulthard,David Coulthard,1971-03-27,mclaren,2,2,Finished
+1998,1,1998-03-08,frentzen,Heinz-Harald Frentzen,1967-05-18,williams,6,3,+1 Lap
+1998,1,1998-03-08,irvine,Eddie Irvine,1965-11-10,ferrari,8,4,+1 Lap
+1998,1,1998-03-08,villeneuve,Jacques Villeneuve,1971-04-09,williams,4,5,+1 Lap
+1998,1,1998-03-08,herbert,Johnny Herbert,1964-06-25,sauber,5,6,+1 Lap
+1998,1,1998-03-08,wurz,Alexander Wurz,1974-02-15,benetton,11,7,+1 Lap
+1998,1,1998-03-08,damon_hill,Damon Hill,1960-09-17,jordan,10,8,+1 Lap
+1998,1,1998-03-08,panis,Olivier Panis,1966-09-02,prost,21,9,+1 Lap
+1998,1,1998-03-08,fisichella,Giancarlo Fisichella,1973-01-14,benetton,7,10,Broken wing
+1998,1,1998-03-08,alesi,Jean Alesi,1964-06-11,sauber,12,11,Engine
+1998,1,1998-03-08,trulli,Jarno Trulli,1974-07-13,prost,15,12,Gearbox
+1998,1,1998-03-08,rosset,Ricardo Rosset,1968-07-27,tyrrell,19,13,Gearbox
+1998,1,1998-03-08,salo,Mika Salo,1966-11-30,arrows,16,14,Gearbox
+1998,1,1998-03-08,tuero,Esteban Tuero,1978-04-22,minardi,17,15,Engine
+1998,1,1998-03-08,nakano,Shinji Nakano,1971-04-01,minardi,22,16,Halfshaft
+1998,1,1998-03-08,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,3,17,Engine
+1998,1,1998-03-08,diniz,Pedro Diniz,1970-05-22,arrows,20,18,Gearbox
+1998,1,1998-03-08,ralf_schumacher,Ralf Schumacher,1975-06-30,jordan,9,19,Collision
+1998,1,1998-03-08,magnussen,Jan Magnussen,1973-07-04,stewart,18,20,Collision
+1998,1,1998-03-08,takagi,Toranosuke Takagi,1974-02-12,tyrrell,13,21,Spun off
+1998,1,1998-03-08,barrichello,Rubens Barrichello,1972-05-23,stewart,14,22,Gearbox
+1999,1,1999-03-07,irvine,Eddie Irvine,1965-11-10,ferrari,6,1,Finished
+1999,1,1999-03-07,frentzen,Heinz-Harald Frentzen,1967-05-18,jordan,5,2,Finished
+1999,1,1999-03-07,ralf_schumacher,Ralf Schumacher,1975-06-30,williams,8,3,Finished
+1999,1,1999-03-07,fisichella,Giancarlo Fisichella,1973-01-14,benetton,7,4,Finished
+1999,1,1999-03-07,barrichello,Rubens Barrichello,1972-05-23,stewart,4,5,Finished
+1999,1,1999-03-07,rosa,Pedro de la Rosa,1971-02-24,arrows,18,6,Finished
+1999,1,1999-03-07,takagi,Toranosuke Takagi,1974-02-12,arrows,17,7,Finished
+1999,1,1999-03-07,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,3,8,+1 Lap
+1999,1,1999-03-07,zonta,Ricardo Zonta,1976-03-23,bar,19,9,Gearbox
+1999,1,1999-03-07,badoer,Luca Badoer,1971-01-25,minardi,21,10,Gearbox
+1999,1,1999-03-07,wurz,Alexander Wurz,1974-02-15,benetton,10,11,Suspension
+1999,1,1999-03-07,diniz,Pedro Diniz,1970-05-22,sauber,14,12,Transmission
+1999,1,1999-03-07,gene,Marc Gené,1974-03-29,minardi,22,13,Collision
+1999,1,1999-03-07,trulli,Jarno Trulli,1974-07-13,prost,12,14,Collision
+1999,1,1999-03-07,panis,Olivier Panis,1966-09-02,prost,20,15,Wheel
+1999,1,1999-03-07,hakkinen,Mika Häkkinen,1968-09-28,mclaren,1,16,Throttle
+1999,1,1999-03-07,zanardi,Alessandro Zanardi,1966-10-23,williams,15,17,Spun off
+1999,1,1999-03-07,coulthard,David Coulthard,1971-03-27,mclaren,2,18,Hydraulics
+1999,1,1999-03-07,villeneuve,Jacques Villeneuve,1971-04-09,bar,11,19,Rear wing
+1999,1,1999-03-07,damon_hill,Damon Hill,1960-09-17,jordan,9,20,Collision
+1999,1,1999-03-07,alesi,Jean Alesi,1964-06-11,sauber,16,21,Gearbox
+1999,1,1999-03-07,herbert,Johnny Herbert,1964-06-25,stewart,13,22,Fire
+2000,1,2000-03-12,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,3,1,Finished
+2000,1,2000-03-12,barrichello,Rubens Barrichello,1972-05-23,ferrari,4,2,Finished
+2000,1,2000-03-12,ralf_schumacher,Ralf Schumacher,1975-06-30,williams,11,3,Finished
+2000,1,2000-03-12,villeneuve,Jacques Villeneuve,1971-04-09,bar,8,4,Finished
+2000,1,2000-03-12,fisichella,Giancarlo Fisichella,1973-01-14,benetton,9,5,Finished
+2000,1,2000-03-12,zonta,Ricardo Zonta,1976-03-23,bar,16,6,Finished
+2000,1,2000-03-12,wurz,Alexander Wurz,1974-02-15,benetton,14,7,Finished
+2000,1,2000-03-12,gene,Marc Gené,1974-03-29,minardi,18,8,+1 Lap
+2000,1,2000-03-12,heidfeld,Nick Heidfeld,1977-05-10,prost,15,9,+2 Laps
+2000,1,2000-03-12,salo,Mika Salo,1966-11-30,sauber,10,10,Disqualified
+2000,1,2000-03-12,button,Jenson Button,1980-01-19,williams,21,11,Engine
+2000,1,2000-03-12,diniz,Pedro Diniz,1970-05-22,sauber,19,12,Transmission
+2000,1,2000-03-12,mazzacane,Gastón Mazzacane,1975-05-08,minardi,22,13,Gearbox
+2000,1,2000-03-12,frentzen,Heinz-Harald Frentzen,1967-05-18,jordan,5,14,Hydraulics
+2000,1,2000-03-12,trulli,Jarno Trulli,1974-07-13,jordan,6,15,Engine
+2000,1,2000-03-12,alesi,Jean Alesi,1964-06-11,prost,17,16,Hydraulics
+2000,1,2000-03-12,hakkinen,Mika Häkkinen,1968-09-28,mclaren,1,17,Engine
+2000,1,2000-03-12,verstappen,Jos Verstappen,1972-03-04,arrows,13,18,Suspension
+2000,1,2000-03-12,coulthard,David Coulthard,1971-03-27,mclaren,2,19,Engine
+2000,1,2000-03-12,rosa,Pedro de la Rosa,1971-02-24,arrows,12,20,Suspension
+2000,1,2000-03-12,irvine,Eddie Irvine,1965-11-10,jaguar,7,21,Spun off
+2000,1,2000-03-12,herbert,Johnny Herbert,1964-06-25,jaguar,20,22,Clutch
+2001,1,2001-03-04,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,1,1,Finished
+2001,1,2001-03-04,coulthard,David Coulthard,1971-03-27,mclaren,6,2,Finished
+2001,1,2001-03-04,barrichello,Rubens Barrichello,1972-05-23,ferrari,2,3,Finished
+2001,1,2001-03-04,heidfeld,Nick Heidfeld,1977-05-10,sauber,10,4,Finished
+2001,1,2001-03-04,frentzen,Heinz-Harald Frentzen,1967-05-18,jordan,4,5,Finished
+2001,1,2001-03-04,raikkonen,Kimi Räikkönen,1979-10-17,sauber,13,6,Finished
+2001,1,2001-03-04,panis,Olivier Panis,1966-09-02,bar,9,7,Finished
+2001,1,2001-03-04,burti,Luciano Burti,1975-03-05,jaguar,21,8,+1 Lap
+2001,1,2001-03-04,alesi,Jean Alesi,1964-06-11,prost,14,9,+1 Lap
+2001,1,2001-03-04,verstappen,Jos Verstappen,1972-03-04,arrows,15,10,+1 Lap
+2001,1,2001-03-04,irvine,Eddie Irvine,1965-11-10,jaguar,12,11,+1 Lap
+2001,1,2001-03-04,alonso,Fernando Alonso,1981-07-29,minardi,19,12,+2 Laps
+2001,1,2001-03-04,fisichella,Giancarlo Fisichella,1973-01-14,benetton,17,13,+3 Laps
+2001,1,2001-03-04,button,Jenson Button,1980-01-19,benetton,16,14,Electrical
+2001,1,2001-03-04,montoya,Juan Pablo Montoya,1975-09-20,williams,11,15,Engine
+2001,1,2001-03-04,trulli,Jarno Trulli,1974-07-13,jordan,7,16,Engine
+2001,1,2001-03-04,hakkinen,Mika Häkkinen,1968-09-28,mclaren,3,17,Suspension
+2001,1,2001-03-04,ralf_schumacher,Ralf Schumacher,1975-06-30,williams,5,18,Collision
+2001,1,2001-03-04,villeneuve,Jacques Villeneuve,1971-04-09,bar,8,19,Collision
+2001,1,2001-03-04,marques,Tarso Marques,1976-01-19,minardi,22,20,Battery
+2001,1,2001-03-04,bernoldi,Enrique Bernoldi,1978-10-19,arrows,18,21,Spun off
+2001,1,2001-03-04,mazzacane,Gastón Mazzacane,1975-05-08,prost,20,22,Brakes
+2002,1,2002-03-03,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,2,1,Finished
+2002,1,2002-03-03,montoya,Juan Pablo Montoya,1975-09-20,williams,6,2,Finished
+2002,1,2002-03-03,raikkonen,Kimi Räikkönen,1979-10-17,mclaren,5,3,Finished
+2002,1,2002-03-03,irvine,Eddie Irvine,1965-11-10,jaguar,19,4,+1 Lap
+2002,1,2002-03-03,webber,Mark Webber,1976-08-27,minardi,18,5,+2 Laps
+2002,1,2002-03-03,salo,Mika Salo,1966-11-30,toyota,14,6,+2 Laps
+2002,1,2002-03-03,yoong,Alex Yoong,1976-07-20,minardi,21,7,+3 Laps
+2002,1,2002-03-03,rosa,Pedro de la Rosa,1971-02-24,jaguar,20,8,+5 Laps
+2002,1,2002-03-03,coulthard,David Coulthard,1971-03-27,mclaren,4,9,Gearbox
+2002,1,2002-03-03,villeneuve,Jacques Villeneuve,1971-04-09,bar,13,10,Broken wing
+2002,1,2002-03-03,frentzen,Heinz-Harald Frentzen,1967-05-18,arrows,15,11,Disqualified
+2002,1,2002-03-03,bernoldi,Enrique Bernoldi,1978-10-19,arrows,17,12,Disqualified
+2002,1,2002-03-03,sato,Takuma Sato,1977-01-28,jordan,22,13,Electrical
+2002,1,2002-03-03,trulli,Jarno Trulli,1974-07-13,renault,7,14,Spun off
+2002,1,2002-03-03,barrichello,Rubens Barrichello,1972-05-23,ferrari,1,15,Collision
+2002,1,2002-03-03,ralf_schumacher,Ralf Schumacher,1975-06-30,williams,3,16,Collision
+2002,1,2002-03-03,fisichella,Giancarlo Fisichella,1973-01-14,jordan,8,17,Collision
+2002,1,2002-03-03,massa,Felipe Massa,1981-04-25,sauber,9,18,Collision
+2002,1,2002-03-03,heidfeld,Nick Heidfeld,1977-05-10,sauber,10,19,Collision
+2002,1,2002-03-03,button,Jenson Button,1980-01-19,renault,11,20,Collision
+2002,1,2002-03-03,panis,Olivier Panis,1966-09-02,bar,12,21,Collision
+2002,1,2002-03-03,mcnish,Allan McNish,1969-12-29,toyota,16,22,Collision
+2003,1,2003-03-09,coulthard,David Coulthard,1971-03-27,mclaren,11,1,Finished
+2003,1,2003-03-09,montoya,Juan Pablo Montoya,1975-09-20,williams,3,2,Finished
+2003,1,2003-03-09,raikkonen,Kimi Räikkönen,1979-10-17,mclaren,15,3,Finished
+2003,1,2003-03-09,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,1,4,Finished
+2003,1,2003-03-09,trulli,Jarno Trulli,1974-07-13,renault,12,5,Finished
+2003,1,2003-03-09,frentzen,Heinz-Harald Frentzen,1967-05-18,sauber,4,6,Finished
+2003,1,2003-03-09,alonso,Fernando Alonso,1981-07-29,renault,10,7,Finished
+2003,1,2003-03-09,ralf_schumacher,Ralf Schumacher,1975-06-30,williams,9,8,Finished
+2003,1,2003-03-09,villeneuve,Jacques Villeneuve,1971-04-09,bar,6,9,Finished
+2003,1,2003-03-09,button,Jenson Button,1980-01-19,bar,8,10,Finished
+2003,1,2003-03-09,verstappen,Jos Verstappen,1972-03-04,minardi,20,11,+1 Lap
+2003,1,2003-03-09,fisichella,Giancarlo Fisichella,1973-01-14,jordan,13,12,Gearbox
+2003,1,2003-03-09,pizzonia,Antônio Pizzonia,1980-09-11,jaguar,18,13,Suspension
+2003,1,2003-03-09,panis,Olivier Panis,1966-09-02,toyota,5,14,Fuel pressure
+2003,1,2003-03-09,heidfeld,Nick Heidfeld,1977-05-10,sauber,7,15,Suspension
+2003,1,2003-03-09,wilson,Justin Wilson,1978-07-31,minardi,19,16,Radiator
+2003,1,2003-03-09,webber,Mark Webber,1976-08-27,jaguar,14,17,Suspension
+2003,1,2003-03-09,matta,Cristiano da Matta,1973-09-19,toyota,16,18,Spun off
+2003,1,2003-03-09,firman,Ralph Firman,1975-05-20,jordan,17,19,Accident
+2003,1,2003-03-09,barrichello,Rubens Barrichello,1972-05-23,ferrari,2,20,Accident
+2004,1,2004-03-07,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,1,1,Finished
+2004,1,2004-03-07,barrichello,Rubens Barrichello,1972-05-23,ferrari,2,2,Finished
+2004,1,2004-03-07,alonso,Fernando Alonso,1981-07-29,renault,5,3,Finished
+2004,1,2004-03-07,ralf_schumacher,Ralf Schumacher,1975-06-30,williams,8,4,Finished
+2004,1,2004-03-07,montoya,Juan Pablo Montoya,1975-09-20,williams,3,5,Finished
+2004,1,2004-03-07,button,Jenson Button,1980-01-19,bar,4,6,Finished
+2004,1,2004-03-07,trulli,Jarno Trulli,1974-07-13,renault,9,7,+1 Lap
+2004,1,2004-03-07,coulthard,David Coulthard,1971-03-27,mclaren,12,8,+1 Lap
+2004,1,2004-03-07,sato,Takuma Sato,1977-01-28,bar,7,9,+1 Lap
+2004,1,2004-03-07,fisichella,Giancarlo Fisichella,1973-01-14,sauber,14,10,+1 Lap
+2004,1,2004-03-07,klien,Christian Klien,1983-02-07,jaguar,19,11,+2 Laps
+2004,1,2004-03-07,matta,Cristiano da Matta,1973-09-19,toyota,13,12,+2 Laps
+2004,1,2004-03-07,panis,Olivier Panis,1966-09-02,toyota,18,13,+2 Laps
+2004,1,2004-03-07,pantano,Giorgio Pantano,1979-02-04,jordan,16,14,+3 Laps
+2004,1,2004-03-07,massa,Felipe Massa,1981-04-25,sauber,11,15,Engine
+2004,1,2004-03-07,heidfeld,Nick Heidfeld,1977-05-10,jordan,15,16,Transmission
+2004,1,2004-03-07,bruni,Gianmaria Bruni,1981-05-30,minardi,20,17,Not classified
+2004,1,2004-03-07,webber,Mark Webber,1976-08-27,jaguar,6,18,Transmission
+2004,1,2004-03-07,baumgartner,Zsolt Baumgartner,1981-01-01,minardi,17,19,Electrical
+2004,1,2004-03-07,raikkonen,Kimi Räikkönen,1979-10-17,mclaren,10,20,Engine
+2005,1,2005-03-06,fisichella,Giancarlo Fisichella,1973-01-14,renault,1,1,Finished
+2005,1,2005-03-06,barrichello,Rubens Barrichello,1972-05-23,ferrari,11,2,Finished
+2005,1,2005-03-06,alonso,Fernando Alonso,1981-07-29,renault,13,3,Finished
+2005,1,2005-03-06,coulthard,David Coulthard,1971-03-27,red_bull,5,4,Finished
+2005,1,2005-03-06,webber,Mark Webber,1976-08-27,williams,3,5,Finished
+2005,1,2005-03-06,montoya,Juan Pablo Montoya,1975-09-20,mclaren,9,6,Finished
+2005,1,2005-03-06,klien,Christian Klien,1983-02-07,red_bull,6,7,Finished
+2005,1,2005-03-06,raikkonen,Kimi Räikkönen,1979-10-17,mclaren,10,8,Finished
+2005,1,2005-03-06,trulli,Jarno Trulli,1974-07-13,toyota,2,9,Finished
+2005,1,2005-03-06,massa,Felipe Massa,1981-04-25,sauber,18,10,Finished
+2005,1,2005-03-06,button,Jenson Button,1980-01-19,bar,8,11,+1 Lap
+2005,1,2005-03-06,ralf_schumacher,Ralf Schumacher,1975-06-30,toyota,15,12,+1 Lap
+2005,1,2005-03-06,villeneuve,Jacques Villeneuve,1971-04-09,sauber,4,13,+1 Lap
+2005,1,2005-03-06,sato,Takuma Sato,1977-01-28,bar,20,14,+2 Laps
+2005,1,2005-03-06,karthikeyan,Narain Karthikeyan,1977-01-14,jordan,12,15,+2 Laps
+2005,1,2005-03-06,monteiro,Tiago Monteiro,1976-07-24,jordan,14,16,+2 Laps
+2005,1,2005-03-06,friesacher,Patrick Friesacher,1980-09-26,minardi,16,17,+4 Laps
+2005,1,2005-03-06,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,19,18,Accident
+2005,1,2005-03-06,heidfeld,Nick Heidfeld,1977-05-10,williams,7,19,Accident
+2005,1,2005-03-06,albers,Christijan Albers,1979-04-16,minardi,17,20,Gearbox
+2006,3,2006-04-02,alonso,Fernando Alonso,1981-07-29,renault,3,1,Finished
+2006,3,2006-04-02,raikkonen,Kimi Räikkönen,1979-10-17,mclaren,4,2,Finished
+2006,3,2006-04-02,ralf_schumacher,Ralf Schumacher,1975-06-30,toyota,6,3,Finished
+2006,3,2006-04-02,heidfeld,Nick Heidfeld,1977-05-10,bmw_sauber,8,4,Finished
+2006,3,2006-04-02,fisichella,Giancarlo Fisichella,1973-01-14,renault,2,5,Finished
+2006,3,2006-04-02,villeneuve,Jacques Villeneuve,1971-04-09,bmw_sauber,19,6,Finished
+2006,3,2006-04-02,barrichello,Rubens Barrichello,1972-05-23,honda,16,7,Finished
+2006,3,2006-04-02,coulthard,David Coulthard,1971-03-27,red_bull,11,8,Finished
+2006,3,2006-04-02,speed,Scott Speed,1983-01-24,toro_rosso,18,9,Finished
+2006,3,2006-04-02,button,Jenson Button,1980-01-19,honda,1,10,+1 Lap
+2006,3,2006-04-02,albers,Christijan Albers,1979-04-16,mf1,17,11,+1 Lap
+2006,3,2006-04-02,sato,Takuma Sato,1977-01-28,super_aguri,21,12,+2 Laps
+2006,3,2006-04-02,ide,Yuji Ide,1975-01-21,super_aguri,22,13,+3 Laps
+2006,3,2006-04-02,montoya,Juan Pablo Montoya,1975-09-20,mclaren,5,14,Electrical
+2006,3,2006-04-02,monteiro,Tiago Monteiro,1976-07-24,mf1,20,15,Mechanical
+2006,3,2006-04-02,liuzzi,Vitantonio Liuzzi,1980-08-06,toro_rosso,12,16,Accident
+2006,3,2006-04-02,michael_schumacher,Michael Schumacher,1969-01-03,ferrari,10,17,Accident
+2006,3,2006-04-02,webber,Mark Webber,1976-08-27,williams,7,18,Transmission
+2006,3,2006-04-02,klien,Christian Klien,1983-02-07,red_bull,13,19,Accident
+2006,3,2006-04-02,trulli,Jarno Trulli,1974-07-13,toyota,9,20,Accident
+2006,3,2006-04-02,rosberg,Nico Rosberg,1985-06-27,williams,14,21,Accident
+2006,3,2006-04-02,massa,Felipe Massa,1981-04-25,ferrari,15,22,Accident
+2007,1,2007-03-18,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,1,1,Finished
+2007,1,2007-03-18,alonso,Fernando Alonso,1981-07-29,mclaren,2,2,Finished
+2007,1,2007-03-18,hamilton,Lewis Hamilton,1985-01-07,mclaren,4,3,Finished
+2007,1,2007-03-18,heidfeld,Nick Heidfeld,1977-05-10,bmw_sauber,3,4,Finished
+2007,1,2007-03-18,fisichella,Giancarlo Fisichella,1973-01-14,renault,6,5,Finished
+2007,1,2007-03-18,massa,Felipe Massa,1981-04-25,ferrari,22,6,Finished
+2007,1,2007-03-18,rosberg,Nico Rosberg,1985-06-27,williams,12,7,+1 Lap
+2007,1,2007-03-18,ralf_schumacher,Ralf Schumacher,1975-06-30,toyota,9,8,+1 Lap
+2007,1,2007-03-18,trulli,Jarno Trulli,1974-07-13,toyota,8,9,+1 Lap
+2007,1,2007-03-18,kovalainen,Heikki Kovalainen,1981-10-19,renault,13,10,+1 Lap
+2007,1,2007-03-18,barrichello,Rubens Barrichello,1972-05-23,honda,16,11,+1 Lap
+2007,1,2007-03-18,sato,Takuma Sato,1977-01-28,super_aguri,10,12,+1 Lap
+2007,1,2007-03-18,webber,Mark Webber,1976-08-27,red_bull,7,13,+1 Lap
+2007,1,2007-03-18,liuzzi,Vitantonio Liuzzi,1980-08-06,toro_rosso,19,14,+1 Lap
+2007,1,2007-03-18,button,Jenson Button,1980-01-19,honda,14,15,+1 Lap
+2007,1,2007-03-18,davidson,Anthony Davidson,1979-04-18,super_aguri,11,16,+2 Laps
+2007,1,2007-03-18,sutil,Adrian Sutil,1983-01-11,spyker,20,17,+2 Laps
+2007,1,2007-03-18,wurz,Alexander Wurz,1974-02-15,williams,15,18,Collision
+2007,1,2007-03-18,coulthard,David Coulthard,1971-03-27,red_bull,18,19,Collision
+2007,1,2007-03-18,kubica,Robert Kubica,1984-12-07,bmw_sauber,5,20,Gearbox
+2007,1,2007-03-18,speed,Scott Speed,1983-01-24,toro_rosso,17,21,Puncture
+2007,1,2007-03-18,albers,Christijan Albers,1979-04-16,spyker,21,22,Accident
+2008,1,2008-03-16,hamilton,Lewis Hamilton,1985-01-07,mclaren,1,1,Finished
+2008,1,2008-03-16,heidfeld,Nick Heidfeld,1977-05-10,bmw_sauber,5,2,Finished
+2008,1,2008-03-16,rosberg,Nico Rosberg,1985-06-27,williams,7,3,Finished
+2008,1,2008-03-16,alonso,Fernando Alonso,1981-07-29,renault,11,4,Finished
+2008,1,2008-03-16,kovalainen,Heikki Kovalainen,1981-10-19,mclaren,3,5,Finished
+2008,1,2008-03-16,nakajima,Kazuki Nakajima,1985-01-11,williams,13,6,+1 Lap
+2008,1,2008-03-16,bourdais,Sébastien Bourdais,1979-02-28,toro_rosso,17,7,Engine
+2008,1,2008-03-16,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,15,8,Engine
+2008,1,2008-03-16,kubica,Robert Kubica,1984-12-07,bmw_sauber,2,9,Collision
+2008,1,2008-03-16,glock,Timo Glock,1982-03-18,toyota,18,10,Accident
+2008,1,2008-03-16,sato,Takuma Sato,1977-01-28,super_aguri,19,11,Transmission
+2008,1,2008-03-16,piquet_jr,Nelson Piquet Jr.,1985-07-25,renault,20,12,Clutch
+2008,1,2008-03-16,massa,Felipe Massa,1981-04-25,ferrari,4,13,Engine
+2008,1,2008-03-16,coulthard,David Coulthard,1971-03-27,red_bull,8,14,Collision
+2008,1,2008-03-16,trulli,Jarno Trulli,1974-07-13,toyota,6,15,Electrical
+2008,1,2008-03-16,sutil,Adrian Sutil,1983-01-11,force_india,22,16,Hydraulics
+2008,1,2008-03-16,webber,Mark Webber,1976-08-27,red_bull,14,17,Collision
+2008,1,2008-03-16,button,Jenson Button,1980-01-19,honda,12,18,Collision
+2008,1,2008-03-16,davidson,Anthony Davidson,1979-04-18,super_aguri,21,19,Collision
+2008,1,2008-03-16,vettel,Sebastian Vettel,1987-07-03,toro_rosso,9,20,Collision
+2008,1,2008-03-16,fisichella,Giancarlo Fisichella,1973-01-14,force_india,16,21,Collision
+2008,1,2008-03-16,barrichello,Rubens Barrichello,1972-05-23,honda,10,22,Disqualified
+2009,1,2009-03-29,button,Jenson Button,1980-01-19,brawn,1,1,Finished
+2009,1,2009-03-29,barrichello,Rubens Barrichello,1972-05-23,brawn,2,2,Finished
+2009,1,2009-03-29,trulli,Jarno Trulli,1974-07-13,toyota,20,3,Finished
+2009,1,2009-03-29,glock,Timo Glock,1982-03-18,toyota,19,4,Finished
+2009,1,2009-03-29,alonso,Fernando Alonso,1981-07-29,renault,10,5,Finished
+2009,1,2009-03-29,rosberg,Nico Rosberg,1985-06-27,williams,5,6,Finished
+2009,1,2009-03-29,buemi,Sébastien Buemi,1988-10-31,toro_rosso,13,7,Finished
+2009,1,2009-03-29,bourdais,Sébastien Bourdais,1979-02-28,toro_rosso,17,8,Finished
+2009,1,2009-03-29,sutil,Adrian Sutil,1983-01-11,force_india,16,9,Finished
+2009,1,2009-03-29,heidfeld,Nick Heidfeld,1977-05-10,bmw_sauber,9,10,Finished
+2009,1,2009-03-29,fisichella,Giancarlo Fisichella,1973-01-14,force_india,15,11,Finished
+2009,1,2009-03-29,webber,Mark Webber,1976-08-27,red_bull,8,12,+1 Lap
+2009,1,2009-03-29,vettel,Sebastian Vettel,1987-07-03,red_bull,3,13,Collision
+2009,1,2009-03-29,kubica,Robert Kubica,1984-12-07,bmw_sauber,4,14,Collision
+2009,1,2009-03-29,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,7,15,Differential
+2009,1,2009-03-29,massa,Felipe Massa,1981-04-25,ferrari,6,16,Suspension
+2009,1,2009-03-29,piquet_jr,Nelson Piquet Jr.,1985-07-25,renault,14,17,Spun off
+2009,1,2009-03-29,nakajima,Kazuki Nakajima,1985-01-11,williams,11,18,Accident
+2009,1,2009-03-29,kovalainen,Heikki Kovalainen,1981-10-19,mclaren,12,19,Collision
+2009,1,2009-03-29,hamilton,Lewis Hamilton,1985-01-07,mclaren,18,20,Disqualified
+2010,2,2010-03-28,button,Jenson Button,1980-01-19,mclaren,4,1,Finished
+2010,2,2010-03-28,kubica,Robert Kubica,1984-12-07,renault,9,2,Finished
+2010,2,2010-03-28,massa,Felipe Massa,1981-04-25,ferrari,5,3,Finished
+2010,2,2010-03-28,alonso,Fernando Alonso,1981-07-29,ferrari,3,4,Finished
+2010,2,2010-03-28,rosberg,Nico Rosberg,1985-06-27,mercedes,6,5,Finished
+2010,2,2010-03-28,hamilton,Lewis Hamilton,1985-01-07,mclaren,11,6,Finished
+2010,2,2010-03-28,liuzzi,Vitantonio Liuzzi,1980-08-06,force_india,13,7,Finished
+2010,2,2010-03-28,barrichello,Rubens Barrichello,1972-05-23,williams,8,8,Finished
+2010,2,2010-03-28,webber,Mark Webber,1976-08-27,red_bull,2,9,Finished
+2010,2,2010-03-28,michael_schumacher,Michael Schumacher,1969-01-03,mercedes,7,10,Finished
+2010,2,2010-03-28,alguersuari,Jaime Alguersuari,1990-03-23,toro_rosso,17,11,Finished
+2010,2,2010-03-28,rosa,Pedro de la Rosa,1971-02-24,sauber,14,12,Finished
+2010,2,2010-03-28,kovalainen,Heikki Kovalainen,1981-10-19,lotus_racing,19,13,+2 Laps
+2010,2,2010-03-28,chandhok,Karun Chandhok,1984-01-19,hrt,22,14,+5 Laps
+2010,2,2010-03-28,glock,Timo Glock,1982-03-18,virgin,23,15,Suspension
+2010,2,2010-03-28,grassi,Lucas di Grassi,1984-08-11,virgin,24,16,Hydraulics
+2010,2,2010-03-28,vettel,Sebastian Vettel,1987-07-03,red_bull,1,17,Wheel
+2010,2,2010-03-28,sutil,Adrian Sutil,1983-01-11,force_india,10,18,Engine
+2010,2,2010-03-28,petrov,Vitaly Petrov,1984-09-08,renault,18,19,Spun off
+2010,2,2010-03-28,bruno_senna,Bruno Senna,1983-10-15,hrt,21,20,Hydraulics
+2010,2,2010-03-28,buemi,Sébastien Buemi,1988-10-31,toro_rosso,12,21,Collision
+2010,2,2010-03-28,hulkenberg,Nico Hülkenberg,1987-08-19,williams,15,22,Collision
+2010,2,2010-03-28,kobayashi,Kamui Kobayashi,1986-09-13,sauber,16,23,Collision
+2010,2,2010-03-28,trulli,Jarno Trulli,1974-07-13,lotus_racing,20,24,Hydraulics
+2011,1,2011-03-27,vettel,Sebastian Vettel,1987-07-03,red_bull,1,1,Finished
+2011,1,2011-03-27,hamilton,Lewis Hamilton,1985-01-07,mclaren,2,2,Finished
+2011,1,2011-03-27,petrov,Vitaly Petrov,1984-09-08,renault,6,3,Finished
+2011,1,2011-03-27,alonso,Fernando Alonso,1981-07-29,ferrari,5,4,Finished
+2011,1,2011-03-27,webber,Mark Webber,1976-08-27,red_bull,3,5,Finished
+2011,1,2011-03-27,button,Jenson Button,1980-01-19,mclaren,4,6,Finished
+2011,1,2011-03-27,massa,Felipe Massa,1981-04-25,ferrari,8,7,Finished
+2011,1,2011-03-27,buemi,Sébastien Buemi,1988-10-31,toro_rosso,10,8,+1 Lap
+2011,1,2011-03-27,sutil,Adrian Sutil,1983-01-11,force_india,16,9,+1 Lap
+2011,1,2011-03-27,resta,Paul di Resta,1986-04-16,force_india,14,10,+1 Lap
+2011,1,2011-03-27,alguersuari,Jaime Alguersuari,1990-03-23,toro_rosso,12,11,+1 Lap
+2011,1,2011-03-27,heidfeld,Nick Heidfeld,1977-05-10,renault,18,12,+1 Lap
+2011,1,2011-03-27,trulli,Jarno Trulli,1974-07-13,lotus_racing,20,13,+2 Laps
+2011,1,2011-03-27,ambrosio,Jérôme d'Ambrosio,1985-12-27,virgin,22,14,+4 Laps
+2011,1,2011-03-27,glock,Timo Glock,1982-03-18,virgin,21,15,+9 Laps
+2011,1,2011-03-27,barrichello,Rubens Barrichello,1972-05-23,williams,17,16,Transmission
+2011,1,2011-03-27,rosberg,Nico Rosberg,1985-06-27,mercedes,7,17,Collision
+2011,1,2011-03-27,kovalainen,Heikki Kovalainen,1981-10-19,lotus_racing,19,18,Water leak
+2011,1,2011-03-27,michael_schumacher,Michael Schumacher,1969-01-03,mercedes,11,19,Collision
+2011,1,2011-03-27,maldonado,Pastor Maldonado,1985-03-09,williams,15,20,Transmission
+2011,1,2011-03-27,kobayashi,Kamui Kobayashi,1986-09-13,sauber,9,21,Disqualified
+2011,1,2011-03-27,perez,Sergio Pérez,1990-01-26,sauber,13,22,Disqualified
+2012,1,2012-03-18,button,Jenson Button,1980-01-19,mclaren,2,1,Finished
+2012,1,2012-03-18,vettel,Sebastian Vettel,1987-07-03,red_bull,6,2,Finished
+2012,1,2012-03-18,hamilton,Lewis Hamilton,1985-01-07,mclaren,1,3,Finished
+2012,1,2012-03-18,webber,Mark Webber,1976-08-27,red_bull,5,4,Finished
+2012,1,2012-03-18,alonso,Fernando Alonso,1981-07-29,ferrari,12,5,Finished
+2012,1,2012-03-18,kobayashi,Kamui Kobayashi,1986-09-13,sauber,13,6,Finished
+2012,1,2012-03-18,raikkonen,Kimi Räikkönen,1979-10-17,lotus_f1,17,7,Finished
+2012,1,2012-03-18,perez,Sergio Pérez,1990-01-26,sauber,22,8,Finished
+2012,1,2012-03-18,ricciardo,Daniel Ricciardo,1989-07-01,toro_rosso,10,9,Finished
+2012,1,2012-03-18,resta,Paul di Resta,1986-04-16,force_india,15,10,Finished
+2012,1,2012-03-18,vergne,Jean-Éric Vergne,1990-04-25,toro_rosso,11,11,Finished
+2012,1,2012-03-18,rosberg,Nico Rosberg,1985-06-27,mercedes,7,12,Finished
+2012,1,2012-03-18,maldonado,Pastor Maldonado,1985-03-09,williams,8,13,Accident
+2012,1,2012-03-18,glock,Timo Glock,1982-03-18,marussia,20,14,+1 Lap
+2012,1,2012-03-18,pic,Charles Pic,1990-02-15,marussia,21,15,+5 Laps
+2012,1,2012-03-18,bruno_senna,Bruno Senna,1983-10-15,williams,14,16,Collision
+2012,1,2012-03-18,massa,Felipe Massa,1981-04-25,ferrari,16,17,Collision
+2012,1,2012-03-18,kovalainen,Heikki Kovalainen,1981-10-19,caterham,18,18,Suspension
+2012,1,2012-03-18,petrov,Vitaly Petrov,1984-09-08,caterham,19,19,Steering
+2012,1,2012-03-18,michael_schumacher,Michael Schumacher,1969-01-03,mercedes,4,20,Gearbox
+2012,1,2012-03-18,grosjean,Romain Grosjean,1986-04-17,lotus_f1,3,21,Collision
+2012,1,2012-03-18,hulkenberg,Nico Hülkenberg,1987-08-19,force_india,9,22,Collision
+2013,1,2013-03-17,raikkonen,Kimi Räikkönen,1979-10-17,lotus_f1,7,1,Finished
+2013,1,2013-03-17,alonso,Fernando Alonso,1981-07-29,ferrari,5,2,Finished
+2013,1,2013-03-17,vettel,Sebastian Vettel,1987-07-03,red_bull,1,3,Finished
+2013,1,2013-03-17,massa,Felipe Massa,1981-04-25,ferrari,4,4,Finished
+2013,1,2013-03-17,hamilton,Lewis Hamilton,1985-01-07,mercedes,3,5,Finished
+2013,1,2013-03-17,webber,Mark Webber,1976-08-27,red_bull,2,6,Finished
+2013,1,2013-03-17,sutil,Adrian Sutil,1983-01-11,force_india,12,7,Finished
+2013,1,2013-03-17,resta,Paul di Resta,1986-04-16,force_india,9,8,Finished
+2013,1,2013-03-17,button,Jenson Button,1980-01-19,mclaren,10,9,Finished
+2013,1,2013-03-17,grosjean,Romain Grosjean,1986-04-17,lotus_f1,8,10,Finished
+2013,1,2013-03-17,perez,Sergio Pérez,1990-01-26,mclaren,15,11,Finished
+2013,1,2013-03-17,vergne,Jean-Éric Vergne,1990-04-25,toro_rosso,13,12,Finished
+2013,1,2013-03-17,gutierrez,Esteban Gutiérrez,1991-08-05,sauber,18,13,+1 Lap
+2013,1,2013-03-17,bottas,Valtteri Bottas,1989-08-28,williams,16,14,+1 Lap
+2013,1,2013-03-17,jules_bianchi,Jules Bianchi,1989-08-03,marussia,19,15,+1 Lap
+2013,1,2013-03-17,pic,Charles Pic,1990-02-15,caterham,22,16,+2 Laps
+2013,1,2013-03-17,chilton,Max Chilton,1991-04-21,marussia,20,17,+2 Laps
+2013,1,2013-03-17,garde,Giedo van der Garde,1985-04-25,caterham,21,18,+2 Laps
+2013,1,2013-03-17,ricciardo,Daniel Ricciardo,1989-07-01,toro_rosso,14,19,Hydraulics
+2013,1,2013-03-17,rosberg,Nico Rosberg,1985-06-27,mercedes,6,20,Electrical
+2013,1,2013-03-17,maldonado,Pastor Maldonado,1985-03-09,williams,17,21,Spun off
+2013,1,2013-03-17,hulkenberg,Nico Hülkenberg,1987-08-19,sauber,11,22,Fuel system
+2014,1,2014-03-16,rosberg,Nico Rosberg,1985-06-27,mercedes,3,1,Finished
+2014,1,2014-03-16,kevin_magnussen,Kevin Magnussen,1992-10-05,mclaren,4,2,Finished
+2014,1,2014-03-16,button,Jenson Button,1980-01-19,mclaren,10,3,Finished
+2014,1,2014-03-16,alonso,Fernando Alonso,1981-07-29,ferrari,5,4,Finished
+2014,1,2014-03-16,bottas,Valtteri Bottas,1989-08-28,williams,15,5,Finished
+2014,1,2014-03-16,hulkenberg,Nico Hülkenberg,1987-08-19,force_india,7,6,Finished
+2014,1,2014-03-16,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,11,7,Finished
+2014,1,2014-03-16,vergne,Jean-Éric Vergne,1990-04-25,toro_rosso,6,8,Finished
+2014,1,2014-03-16,kvyat,Daniil Kvyat,1994-04-26,toro_rosso,8,9,Finished
+2014,1,2014-03-16,perez,Sergio Pérez,1990-01-26,force_india,16,10,Finished
+2014,1,2014-03-16,sutil,Adrian Sutil,1983-01-11,sauber,13,11,+1 Lap
+2014,1,2014-03-16,gutierrez,Esteban Gutiérrez,1991-08-05,sauber,20,12,+1 Lap
+2014,1,2014-03-16,chilton,Max Chilton,1991-04-21,marussia,17,13,+2 Laps
+2014,1,2014-03-16,jules_bianchi,Jules Bianchi,1989-08-03,marussia,18,14,+8 Laps
+2014,1,2014-03-16,grosjean,Romain Grosjean,1986-04-17,lotus_f1,22,15,ERS
+2014,1,2014-03-16,maldonado,Pastor Maldonado,1985-03-09,lotus_f1,21,16,ERS
+2014,1,2014-03-16,ericsson,Marcus Ericsson,1990-09-02,caterham,19,17,Oil pressure
+2014,1,2014-03-16,vettel,Sebastian Vettel,1987-07-03,red_bull,12,18,Engine
+2014,1,2014-03-16,hamilton,Lewis Hamilton,1985-01-07,mercedes,1,19,Engine
+2014,1,2014-03-16,massa,Felipe Massa,1981-04-25,williams,9,20,Collision
+2014,1,2014-03-16,kobayashi,Kamui Kobayashi,1986-09-13,caterham,14,21,Collision
+2014,1,2014-03-16,ricciardo,Daniel Ricciardo,1989-07-01,red_bull,2,22,Disqualified
+2015,1,2015-03-15,hamilton,Lewis Hamilton,1985-01-07,mercedes,1,1,Finished
+2015,1,2015-03-15,rosberg,Nico Rosberg,1985-06-27,mercedes,2,2,Finished
+2015,1,2015-03-15,vettel,Sebastian Vettel,1987-07-03,ferrari,4,3,Finished
+2015,1,2015-03-15,massa,Felipe Massa,1981-04-25,williams,3,4,Finished
+2015,1,2015-03-15,nasr,Felipe Nasr,1992-08-21,sauber,10,5,Finished
+2015,1,2015-03-15,ricciardo,Daniel Ricciardo,1989-07-01,red_bull,6,6,+1 Lap
+2015,1,2015-03-15,hulkenberg,Nico Hülkenberg,1987-08-19,force_india,13,7,+1 Lap
+2015,1,2015-03-15,ericsson,Marcus Ericsson,1990-09-02,sauber,15,8,+1 Lap
+2015,1,2015-03-15,sainz,Carlos Sainz,1994-09-01,toro_rosso,7,9,+1 Lap
+2015,1,2015-03-15,perez,Sergio Pérez,1990-01-26,force_india,14,10,+1 Lap
+2015,1,2015-03-15,button,Jenson Button,1980-01-19,mclaren,16,11,+2 Laps
+2015,1,2015-03-15,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,5,12,Wheel
+2015,1,2015-03-15,max_verstappen,Max Verstappen,1997-09-30,toro_rosso,11,13,Engine
+2015,1,2015-03-15,grosjean,Romain Grosjean,1986-04-17,lotus_f1,8,14,Power loss
+2015,1,2015-03-15,maldonado,Pastor Maldonado,1985-03-09,lotus_f1,9,15,Accident
+2015,1,2015-03-15,kvyat,Daniil Kvyat,1994-04-26,red_bull,12,16,Withdrew
+2015,1,2015-03-15,kevin_magnussen,Kevin Magnussen,1992-10-05,mclaren,17,17,Withdrew
+2015,1,2015-03-15,bottas,Valtteri Bottas,1989-08-28,williams,0,18,Withdrew
+2016,1,2016-03-20,rosberg,Nico Rosberg,1985-06-27,mercedes,2,1,Finished
+2016,1,2016-03-20,hamilton,Lewis Hamilton,1985-01-07,mercedes,1,2,Finished
+2016,1,2016-03-20,vettel,Sebastian Vettel,1987-07-03,ferrari,3,3,Finished
+2016,1,2016-03-20,ricciardo,Daniel Ricciardo,1989-07-01,red_bull,8,4,Finished
+2016,1,2016-03-20,massa,Felipe Massa,1981-04-25,williams,6,5,Finished
+2016,1,2016-03-20,grosjean,Romain Grosjean,1986-04-17,haas,19,6,Finished
+2016,1,2016-03-20,hulkenberg,Nico Hülkenberg,1987-08-19,force_india,10,7,Finished
+2016,1,2016-03-20,bottas,Valtteri Bottas,1989-08-28,williams,16,8,Finished
+2016,1,2016-03-20,sainz,Carlos Sainz,1994-09-01,toro_rosso,7,9,Finished
+2016,1,2016-03-20,max_verstappen,Max Verstappen,1997-09-30,toro_rosso,5,10,Finished
+2016,1,2016-03-20,jolyon_palmer,Jolyon Palmer,1991-01-20,renault,13,11,Finished
+2016,1,2016-03-20,kevin_magnussen,Kevin Magnussen,1992-10-05,renault,14,12,Finished
+2016,1,2016-03-20,perez,Sergio Pérez,1990-01-26,force_india,9,13,Finished
+2016,1,2016-03-20,button,Jenson Button,1980-01-19,mclaren,12,14,+1 Lap
+2016,1,2016-03-20,nasr,Felipe Nasr,1992-08-21,sauber,17,15,+1 Lap
+2016,1,2016-03-20,wehrlein,Pascal Wehrlein,1994-10-18,manor,21,16,+1 Lap
+2016,1,2016-03-20,ericsson,Marcus Ericsson,1990-09-02,sauber,15,17,Engine
+2016,1,2016-03-20,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,4,18,Engine
+2016,1,2016-03-20,haryanto,Rio Haryanto,1993-01-22,manor,22,19,Mechanical
+2016,1,2016-03-20,gutierrez,Esteban Gutiérrez,1991-08-05,haas,20,20,Collision
+2016,1,2016-03-20,alonso,Fernando Alonso,1981-07-29,mclaren,11,21,Collision
+2016,1,2016-03-20,kvyat,Daniil Kvyat,1994-04-26,red_bull,18,22,Retired
+2017,1,2017-03-26,vettel,Sebastian Vettel,1987-07-03,ferrari,2,1,Finished
+2017,1,2017-03-26,hamilton,Lewis Hamilton,1985-01-07,mercedes,1,2,Finished
+2017,1,2017-03-26,bottas,Valtteri Bottas,1989-08-28,mercedes,3,3,Finished
+2017,1,2017-03-26,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,4,4,Finished
+2017,1,2017-03-26,max_verstappen,Max Verstappen,1997-09-30,red_bull,5,5,Finished
+2017,1,2017-03-26,massa,Felipe Massa,1981-04-25,williams,7,6,Finished
+2017,1,2017-03-26,perez,Sergio Pérez,1990-01-26,force_india,10,7,+1 Lap
+2017,1,2017-03-26,sainz,Carlos Sainz,1994-09-01,toro_rosso,8,8,+1 Lap
+2017,1,2017-03-26,kvyat,Daniil Kvyat,1994-04-26,toro_rosso,9,9,+1 Lap
+2017,1,2017-03-26,ocon,Esteban Ocon,1996-09-17,force_india,13,10,+1 Lap
+2017,1,2017-03-26,hulkenberg,Nico Hülkenberg,1987-08-19,renault,11,11,+1 Lap
+2017,1,2017-03-26,giovinazzi,Antonio Giovinazzi,1993-12-14,sauber,16,12,+2 Laps
+2017,1,2017-03-26,vandoorne,Stoffel Vandoorne,1992-03-26,mclaren,18,13,+2 Laps
+2017,1,2017-03-26,alonso,Fernando Alonso,1981-07-29,mclaren,12,14,Vibrations
+2017,1,2017-03-26,kevin_magnussen,Kevin Magnussen,1992-10-05,haas,17,15,Suspension
+2017,1,2017-03-26,stroll,Lance Stroll,1998-10-29,williams,20,16,Brakes
+2017,1,2017-03-26,ricciardo,Daniel Ricciardo,1989-07-01,red_bull,0,17,Power Unit
+2017,1,2017-03-26,ericsson,Marcus Ericsson,1990-09-02,sauber,14,18,Hydraulics
+2017,1,2017-03-26,jolyon_palmer,Jolyon Palmer,1991-01-20,renault,19,19,Brakes
+2017,1,2017-03-26,grosjean,Romain Grosjean,1986-04-17,haas,6,20,Water leak
+2018,1,2018-03-25,vettel,Sebastian Vettel,1987-07-03,ferrari,3,1,Finished
+2018,1,2018-03-25,hamilton,Lewis Hamilton,1985-01-07,mercedes,1,2,Finished
+2018,1,2018-03-25,raikkonen,Kimi Räikkönen,1979-10-17,ferrari,2,3,Finished
+2018,1,2018-03-25,ricciardo,Daniel Ricciardo,1989-07-01,red_bull,8,4,Finished
+2018,1,2018-03-25,alonso,Fernando Alonso,1981-07-29,mclaren,10,5,Finished
+2018,1,2018-03-25,max_verstappen,Max Verstappen,1997-09-30,red_bull,4,6,Finished
+2018,1,2018-03-25,hulkenberg,Nico Hülkenberg,1987-08-19,renault,7,7,Finished
+2018,1,2018-03-25,bottas,Valtteri Bottas,1989-08-28,mercedes,15,8,Finished
+2018,1,2018-03-25,vandoorne,Stoffel Vandoorne,1992-03-26,mclaren,11,9,Finished
+2018,1,2018-03-25,sainz,Carlos Sainz,1994-09-01,renault,9,10,Finished
+2018,1,2018-03-25,perez,Sergio Pérez,1990-01-26,force_india,12,11,Finished
+2018,1,2018-03-25,ocon,Esteban Ocon,1996-09-17,force_india,14,12,Finished
+2018,1,2018-03-25,leclerc,Charles Leclerc,1997-10-16,sauber,18,13,Finished
+2018,1,2018-03-25,stroll,Lance Stroll,1998-10-29,williams,13,14,Finished
+2018,1,2018-03-25,brendon_hartley,Brendon Hartley,1989-11-10,toro_rosso,16,15,+1 Lap
+2018,1,2018-03-25,grosjean,Romain Grosjean,1986-04-17,haas,6,16,Wheel
+2018,1,2018-03-25,kevin_magnussen,Kevin Magnussen,1992-10-05,haas,5,17,Wheel
+2018,1,2018-03-25,gasly,Pierre Gasly,1996-02-07,toro_rosso,20,18,Engine
+2018,1,2018-03-25,ericsson,Marcus Ericsson,1990-09-02,sauber,17,19,Steering
+2018,1,2018-03-25,sirotkin,Sergey Sirotkin,1995-08-27,williams,19,20,Brakes
+2019,1,2019-03-17,bottas,Valtteri Bottas,1989-08-28,mercedes,2,1,Finished
+2019,1,2019-03-17,hamilton,Lewis Hamilton,1985-01-07,mercedes,1,2,Finished
+2019,1,2019-03-17,max_verstappen,Max Verstappen,1997-09-30,red_bull,4,3,Finished
+2019,1,2019-03-17,vettel,Sebastian Vettel,1987-07-03,ferrari,3,4,Finished
+2019,1,2019-03-17,leclerc,Charles Leclerc,1997-10-16,ferrari,5,5,Finished
+2019,1,2019-03-17,kevin_magnussen,Kevin Magnussen,1992-10-05,haas,7,6,Finished
+2019,1,2019-03-17,hulkenberg,Nico Hülkenberg,1987-08-19,renault,11,7,+1 Lap
+2019,1,2019-03-17,raikkonen,Kimi Räikkönen,1979-10-17,alfa,9,8,+1 Lap
+2019,1,2019-03-17,stroll,Lance Stroll,1998-10-29,racing_point,16,9,+1 Lap
+2019,1,2019-03-17,kvyat,Daniil Kvyat,1994-04-26,toro_rosso,15,10,+1 Lap
+2019,1,2019-03-17,gasly,Pierre Gasly,1996-02-07,red_bull,17,11,+1 Lap
+2019,1,2019-03-17,norris,Lando Norris,1999-11-13,mclaren,8,12,+1 Lap
+2019,1,2019-03-17,perez,Sergio Pérez,1990-01-26,racing_point,10,13,+1 Lap
+2019,1,2019-03-17,albon,Alexander Albon,1996-03-23,toro_rosso,13,14,+1 Lap
+2019,1,2019-03-17,giovinazzi,Antonio Giovinazzi,1993-12-14,alfa,14,15,+1 Lap
+2019,1,2019-03-17,russell,George Russell,1998-02-15,williams,19,16,+2 Laps
+2019,1,2019-03-17,kubica,Robert Kubica,1984-12-07,williams,20,17,+3 Laps
+2019,1,2019-03-17,grosjean,Romain Grosjean,1986-04-17,haas,6,18,Wheel
+2019,1,2019-03-17,ricciardo,Daniel Ricciardo,1989-07-01,renault,12,19,Damage
+2019,1,2019-03-17,sainz,Carlos Sainz,1994-09-01,mclaren,18,20,Engine
+2022,3,2022-04-10,leclerc,Charles Leclerc,1997-10-16,ferrari,1,1,Finished
+2022,3,2022-04-10,perez,Sergio Pérez,1990-01-26,red_bull,3,2,Finished
+2022,3,2022-04-10,russell,George Russell,1998-02-15,mercedes,6,3,Finished
+2022,3,2022-04-10,hamilton,Lewis Hamilton,1985-01-07,mercedes,5,4,Finished
+2022,3,2022-04-10,norris,Lando Norris,1999-11-13,mclaren,4,5,Finished
+2022,3,2022-04-10,ricciardo,Daniel Ricciardo,1989-07-01,mclaren,7,6,Finished
+2022,3,2022-04-10,ocon,Esteban Ocon,1996-09-17,alpine,8,7,Finished
+2022,3,2022-04-10,bottas,Valtteri Bottas,1989-08-28,alfa,12,8,Finished
+2022,3,2022-04-10,gasly,Pierre Gasly,1996-02-07,alphatauri,11,9,Finished
+2022,3,2022-04-10,albon,Alexander Albon,1996-03-23,williams,20,10,Finished
+2022,3,2022-04-10,zhou,Guanyu Zhou,1999-05-30,alfa,14,11,Finished
+2022,3,2022-04-10,stroll,Lance Stroll,1998-10-29,aston_martin,19,12,Finished
+2022,3,2022-04-10,mick_schumacher,Mick Schumacher,1999-03-22,haas,15,13,+1 Lap
+2022,3,2022-04-10,kevin_magnussen,Kevin Magnussen,1992-10-05,haas,16,14,+1 Lap
+2022,3,2022-04-10,tsunoda,Yuki Tsunoda,2000-05-11,alphatauri,13,15,+1 Lap
+2022,3,2022-04-10,latifi,Nicholas Latifi,1995-06-29,williams,18,16,+1 Lap
+2022,3,2022-04-10,alonso,Fernando Alonso,1981-07-29,alpine,10,17,+1 Lap
+2022,3,2022-04-10,max_verstappen,Max Verstappen,1997-09-30,red_bull,2,18,Fuel leak
+2022,3,2022-04-10,vettel,Sebastian Vettel,1987-07-03,aston_martin,17,19,Accident
+2022,3,2022-04-10,sainz,Carlos Sainz,1994-09-01,ferrari,9,20,Spun off
+2023,3,2023-04-02,max_verstappen,Max Verstappen,1997-09-30,red_bull,1,1,Finished
+2023,3,2023-04-02,hamilton,Lewis Hamilton,1985-01-07,mercedes,3,2,Finished
+2023,3,2023-04-02,alonso,Fernando Alonso,1981-07-29,aston_martin,4,3,Finished
+2023,3,2023-04-02,stroll,Lance Stroll,1998-10-29,aston_martin,6,4,Finished
+2023,3,2023-04-02,perez,Sergio Pérez,1990-01-26,red_bull,20,5,Finished
+2023,3,2023-04-02,norris,Lando Norris,1999-11-13,mclaren,13,6,Finished
+2023,3,2023-04-02,hulkenberg,Nico Hülkenberg,1987-08-19,haas,10,7,Finished
+2023,3,2023-04-02,piastri,Oscar Piastri,2001-04-06,mclaren,16,8,Finished
+2023,3,2023-04-02,zhou,Guanyu Zhou,1999-05-30,alfa,17,9,Finished
+2023,3,2023-04-02,tsunoda,Yuki Tsunoda,2000-05-11,alphatauri,12,10,Finished
+2023,3,2023-04-02,bottas,Valtteri Bottas,1989-08-28,alfa,19,11,Finished
+2023,3,2023-04-02,sainz,Carlos Sainz,1994-09-01,ferrari,5,12,Finished
+2023,3,2023-04-02,gasly,Pierre Gasly,1996-02-07,alpine,9,13,Retired
+2023,3,2023-04-02,ocon,Esteban Ocon,1996-09-17,alpine,11,14,Retired
+2023,3,2023-04-02,de_vries,Nyck de Vries,1995-02-06,alphatauri,15,15,Retired
+2023,3,2023-04-02,sargeant,Logan Sargeant,2000-12-31,williams,18,16,Retired
+2023,3,2023-04-02,kevin_magnussen,Kevin Magnussen,1992-10-05,haas,14,17,Retired
+2023,3,2023-04-02,russell,George Russell,1998-02-15,mercedes,2,18,Retired
+2023,3,2023-04-02,albon,Alexander Albon,1996-03-23,williams,8,19,Retired
+2023,3,2023-04-02,leclerc,Charles Leclerc,1997-10-16,ferrari,7,20,Retired
+2024,3,2024-03-24,sainz,Carlos Sainz,1994-09-01,ferrari,2,1,Finished
+2024,3,2024-03-24,leclerc,Charles Leclerc,1997-10-16,ferrari,4,2,Finished
+2024,3,2024-03-24,norris,Lando Norris,1999-11-13,mclaren,3,3,Finished
+2024,3,2024-03-24,piastri,Oscar Piastri,2001-04-06,mclaren,5,4,Finished
+2024,3,2024-03-24,perez,Sergio Pérez,1990-01-26,red_bull,6,5,Finished
+2024,3,2024-03-24,stroll,Lance Stroll,1998-10-29,aston_martin,9,6,Finished
+2024,3,2024-03-24,tsunoda,Yuki Tsunoda,2000-05-11,rb,8,7,Finished
+2024,3,2024-03-24,alonso,Fernando Alonso,1981-07-29,aston_martin,10,8,Finished
+2024,3,2024-03-24,hulkenberg,Nico Hülkenberg,1987-08-19,haas,16,9,Finished
+2024,3,2024-03-24,kevin_magnussen,Kevin Magnussen,1992-10-05,haas,14,10,Lapped
+2024,3,2024-03-24,albon,Alexander Albon,1996-03-23,williams,12,11,Lapped
+2024,3,2024-03-24,ricciardo,Daniel Ricciardo,1989-07-01,rb,18,12,Lapped
+2024,3,2024-03-24,gasly,Pierre Gasly,1996-02-07,alpine,17,13,Lapped
+2024,3,2024-03-24,bottas,Valtteri Bottas,1989-08-28,sauber,13,14,Lapped
+2024,3,2024-03-24,zhou,Guanyu Zhou,1999-05-30,sauber,19,15,Lapped
+2024,3,2024-03-24,ocon,Esteban Ocon,1996-09-17,alpine,15,16,Lapped
+2024,3,2024-03-24,russell,George Russell,1998-02-15,mercedes,7,17,Retired
+2024,3,2024-03-24,hamilton,Lewis Hamilton,1985-01-07,mercedes,11,18,Retired
+2024,3,2024-03-24,max_verstappen,Max Verstappen,1997-09-30,red_bull,1,19,Retired
+2025,1,2025-03-16,norris,Lando Norris,1999-11-13,mclaren,1,1,Finished
+2025,1,2025-03-16,max_verstappen,Max Verstappen,1997-09-30,red_bull,3,2,Finished
+2025,1,2025-03-16,russell,George Russell,1998-02-15,mercedes,4,3,Finished
+2025,1,2025-03-16,antonelli,Andrea Kimi Antonelli,2006-08-25,mercedes,16,4,Finished
+2025,1,2025-03-16,albon,Alexander Albon,1996-03-23,williams,6,5,Finished
+2025,1,2025-03-16,stroll,Lance Stroll,1998-10-29,aston_martin,13,6,Finished
+2025,1,2025-03-16,hulkenberg,Nico Hülkenberg,1987-08-19,sauber,17,7,Finished
+2025,1,2025-03-16,leclerc,Charles Leclerc,1997-10-16,ferrari,7,8,Finished
+2025,1,2025-03-16,piastri,Oscar Piastri,2001-04-06,mclaren,2,9,Finished
+2025,1,2025-03-16,hamilton,Lewis Hamilton,1985-01-07,ferrari,8,10,Finished
+2025,1,2025-03-16,gasly,Pierre Gasly,1996-02-07,alpine,9,11,Finished
+2025,1,2025-03-16,tsunoda,Yuki Tsunoda,2000-05-11,rb,5,12,Finished
+2025,1,2025-03-16,ocon,Esteban Ocon,1996-09-17,haas,19,13,Finished
+2025,1,2025-03-16,bearman,Oliver Bearman,2005-05-08,haas,20,14,Finished
+2025,1,2025-03-16,lawson,Liam Lawson,2002-02-11,red_bull,18,15,Retired
+2025,1,2025-03-16,bortoleto,Gabriel Bortoleto,2004-10-14,sauber,15,16,Retired
+2025,1,2025-03-16,alonso,Fernando Alonso,1981-07-29,aston_martin,12,17,Retired
+2025,1,2025-03-16,sainz,Carlos Sainz,1994-09-01,williams,10,18,Retired
+2025,1,2025-03-16,doohan,Jack Doohan,2003-01-20,alpine,14,19,Retired
+2025,1,2025-03-16,hadjar,Isack Hadjar,2004-09-28,rb,11,20,Retired
+2026,1,2026-03-08,russell,George Russell,1998-02-15,mercedes,1,1,Finished
+2026,1,2026-03-08,antonelli,Andrea Kimi Antonelli,2006-08-25,mercedes,2,2,Finished
+2026,1,2026-03-08,leclerc,Charles Leclerc,1997-10-16,ferrari,4,3,Finished
+2026,1,2026-03-08,hamilton,Lewis Hamilton,1985-01-07,ferrari,7,4,Finished
+2026,1,2026-03-08,norris,Lando Norris,1999-11-13,mclaren,6,5,Finished
+2026,1,2026-03-08,max_verstappen,Max Verstappen,1997-09-30,red_bull,20,6,Finished
+2026,1,2026-03-08,bearman,Oliver Bearman,2005-05-08,haas,12,7,Lapped
+2026,1,2026-03-08,arvid_lindblad,Arvid Lindblad,2007-08-08,rb,9,8,Lapped
+2026,1,2026-03-08,bortoleto,Gabriel Bortoleto,2004-10-14,audi,10,9,Lapped
+2026,1,2026-03-08,gasly,Pierre Gasly,1996-02-07,alpine,14,10,Lapped
+2026,1,2026-03-08,ocon,Esteban Ocon,1996-09-17,haas,13,11,Lapped
+2026,1,2026-03-08,albon,Alexander Albon,1996-03-23,williams,15,12,Lapped
+2026,1,2026-03-08,lawson,Liam Lawson,2002-02-11,rb,8,13,Lapped
+2026,1,2026-03-08,colapinto,Franco Colapinto,2003-05-27,alpine,16,14,Lapped
+2026,1,2026-03-08,sainz,Carlos Sainz,1994-09-01,williams,21,15,Lapped
+2026,1,2026-03-08,perez,Sergio Pérez,1990-01-26,cadillac,18,16,Lapped
+2026,1,2026-03-08,stroll,Lance Stroll,1998-10-29,aston_martin,22,17,Lapped
+2026,1,2026-03-08,alonso,Fernando Alonso,1981-07-29,aston_martin,17,18,Retired
+2026,1,2026-03-08,bottas,Valtteri Bottas,1989-08-28,cadillac,19,19,Retired
+2026,1,2026-03-08,hadjar,Isack Hadjar,2004-09-28,red_bull,3,20,Retired
+2026,1,2026-03-08,piastri,Oscar Piastri,2001-04-06,mclaren,5,21,Did not start
+2026,1,2026-03-08,hulkenberg,Nico Hülkenberg,1987-08-19,audi,11,22,Did not start

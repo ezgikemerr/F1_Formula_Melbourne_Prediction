@@ -1,0 +1,11 @@
+numpy
+pandas>=2.2.2,<3
+requests
+matplotlib>=3.11.1
+seaborn>=0.13.2
+scipy
+scikit-learn==1.6.1
+joblib==1.5.3
+xgboost==3.3.0
+optuna==4.9.0
+ipykernel
